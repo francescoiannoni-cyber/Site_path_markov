@@ -1,0 +1,15 @@
+{
+  "name": "Markov Network",
+  "organization": "Tua Azienda",
+  "description": "Grafo interattivo delle transizioni",
+  "logoUrl": "https://raw.githubusercontent.com/visjs/vis-network/master/examples/network/img/indri.png",
+  "components": [
+    {
+      "id": "markovGraph",
+      "label": "Markov Graph",
+      "file": "index.js",
+      "cssFile": "index.css",
+      "config": "visualization.json"
+    }
+  ]
+}

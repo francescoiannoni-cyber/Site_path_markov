@@ -1,0 +1,33 @@
+/* Rende il contenitore a tutto schermo dentro il widget di Looker */
+body, html {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: #222222; /* Colore di sfondo scuro come nel tuo script Python */
+}
+
+/* Il contenitore specifico per vis.js */
+#viz-container {
+  width: 100%;
+  height: 100vh;
+  display: block;
+}
+
+/* Stile per i tooltip (i messaggi che appaiono passando il mouse) */
+div.vis-network div.vis-tooltip {
+  background-color: #333333 !important;
+  color: #ffffff !important;
+  border: 1px solid #444444 !important;
+  border-radius: 5px !important;
+  padding: 8px !important;
+  font-family: 'Roboto', sans-serif !important;
+  font-size: 12px !important;
+}
+
+/* Rendi la legenda o i testi leggibili */
+.vis-label {
+  color: #ffffff !important;
+  font-family: 'Roboto', sans-serif;
+}
