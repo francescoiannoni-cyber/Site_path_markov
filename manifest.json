@@ -1,6 +1,6 @@
 {
   "name": "Markov Network",
-  "organization": "Tua Azienda",
+  "organization": "FRA",
   "description": "Grafo interattivo delle transizioni",
   "logoUrl": "https://raw.githubusercontent.com/visjs/vis-network/master/examples/network/img/indri.png",
   "components": [
